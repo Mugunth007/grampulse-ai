@@ -38,3 +38,7 @@ https://github.com/Mugunth007/grampulse-ai
 
 ### Demo video link
 [Insert your 3-minute demo video link here]
+
+### Vercel Live Deployment link
+https://grampulse-ai.vercel.app
+
